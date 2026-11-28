@@ -569,6 +569,7 @@ const testsToLoad = [
     { name: "Cardio-Microbiology: Respiratory Bacteria II [Boards] (CV131)", data: window.Test_CV131_Boards },
     { name: "Cardio-Pathology: Pulmonary Infectious Diseases [Recall] (CV132)", data: window.Test_CV132_Recall },
     { name: "Cardio-Pathology: Pulmonary Infectious Diseases [Boards] (CV132)", data: window.Test_CV132_Boards },
+    { name: "Cardio-WEEK 14 CUMULATIVE EXAM (CV122-132)", data: window.Test_Cumulative_CPR_Wk14 },
     { name: "Cardio-OMM: Osteopathic Considerations in Cardiology [Recall] (CV133)", data: window.Test_CV133_Recall },
     { name: "Cardio-OMM: Osteopathic Considerations in Cardiology [Boards] (CV133)", data: window.Test_CV133_Boards },
     { name: "Cardio-OMM: Pulmonary Disease Part 2 [Recall] (CV134)", data: window.Test_CV134_Recall },
