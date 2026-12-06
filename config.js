@@ -42,9 +42,13 @@ const CPR3_FIRST_LECTURE = 113;
 // Section VI (CPR Block 2) when the lecture number is CPR2_FIRST_LECTURE or higher,
 // or Section VII (CPR Block 3) when it is CPR3_FIRST_LECTURE or higher.
 // Cardio2-Review-prefixed tests always route to Section VI (CPR Block 2), regardless of lecture id.
+// Cardio3-Review-prefixed tests always route to Section VII (CPR Block 3), regardless of lecture id.
 function getTestSection(testName) {
     if (/^Cardio2-Review:/.test(testName)) {
         return SECTIONS.find(s => s.id === "cpr2") || null;
+    }
+    if (/^Cardio3-Review:/.test(testName)) {
+        return SECTIONS.find(s => s.id === "cpr3") || null;
     }
     if (/^Cardio-/.test(testName)) {
         // Weekly exams name a range "(CV55-67)"; its first number decides the block.
@@ -639,6 +643,18 @@ const testsToLoad = [
     // (CV116-163). Week 14 is not included.
     // app.js gives it its own "Block Exam" group so the range does not file it under week 13.
     { name: "Cardio-BLOCK 3 CUMULATIVE EXAM (CV116-163)", data: window.Test_Cumulative_CPR_Block3 },
+
+    // CPR Block 3 Review Lectures: 20-item first-order recall drills on PPOM 1 lectures being
+    // revisited for CPR Block 3 (cerebrovascular anatomy and pathology, coagulation pharmacology,
+    // leukemias and lymphomas). The "Cardio3-Review:" prefix routes them to Section VII and groups
+    // them under "Review Lectures". Each set points at the existing L<n> PDF mapping, the same deck
+    // the original Block 3 set (e.g. "1-Blood Supply of the CNS (L4)") uses.
+    { name: "Cardio3-Review: Blood Supply of the CNS (L4)", data: window.Test_Review_L4 },
+    { name: "Cardio3-Review: Aphasias and Common Stroke Syndromes (L54)", data: window.Test_Review_L54 },
+    { name: "Cardio3-Review: Pathology of Cerebrovascular Diseases (L55)", data: window.Test_Review_L55 },
+    { name: "Cardio3-Review: Leukemias and Lymphomas Study Sheet (L154)", data: window.Test_Review_L154 },
+    { name: "Cardio3-Review: Anticoagulants (L164)", data: window.Test_Review_L164 },
+    { name: "Cardio3-Review: Fibrinolytics, Antiplatelets, and Antidotes (L165)", data: window.Test_Review_L165 },
 ];
 
 if (typeof window !== "undefined") {
