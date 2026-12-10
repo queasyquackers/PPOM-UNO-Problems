@@ -452,6 +452,9 @@ const PDF_MAPPING = {
     "PPOM33": "pdfs/Lecture # 33. L. Goldstein, Pharm.D. (PPT).pdf",
     "PPOM34": "pdfs/Lecture # 34. L. Goldstein, Pharm.D. (PPT).pdf",
     "PPOM39": "pdfs/Lecture # 39. L. Goldstein, Pharm.D. (PPT)-1.pdf",
+    // CPR Block 3 review lecture: Plummer's Pathology Review Handout (Lecture 128). The set covers
+    // only its Neoplasia section, pages 5-9 of the handout.
+    "PATH128": "pdfs/Lecture #128. M. Plummer, M.D. (Pathology Review Handout).pdf",
     "CV61": "pdfs/Lecture # 61. D. Zhang, Ph.D. (PPT)-1.pdf",
     "CV65": "pdfs/Lecture # 65. M. Plummer, M.D. (PPT).pdf",
     "CV62": "pdfs/Lecture # 62. D. Zhang, Ph.D. (PPT)-1.pdf",

@@ -42,7 +42,11 @@ const CPR3_FIRST_LECTURE = 113;
 // Section VI (CPR Block 2) when the lecture number is CPR2_FIRST_LECTURE or higher,
 // or Section VII (CPR Block 3) when it is CPR3_FIRST_LECTURE or higher.
 // Cardio2-Review-prefixed tests always route to Section VI (CPR Block 2), regardless of lecture id.
+// Cardio3-Review-prefixed tests always route to Section VII (CPR Block 3), the same way.
 function getTestSection(testName) {
+    if (/^Cardio3-Review:/.test(testName)) {
+        return SECTIONS.find(s => s.id === "cpr3") || null;
+    }
     if (/^Cardio2-Review:/.test(testName)) {
         return SECTIONS.find(s => s.id === "cpr2") || null;
     }
@@ -530,6 +534,10 @@ const testsToLoad = [
     { name: "Cardio2-Review: Sympathomimetics Part 1 (PPOM33)", data: window.Test_Review_PPOM33 },
     { name: "Cardio2-Review: Sympathomimetics Part 2 (PPOM34)", data: window.Test_Review_PPOM34 },
     { name: "Cardio2-Review: Adrenergic Antagonists (PPOM39)", data: window.Test_Review_PPOM39 },
+
+    // CPR Block 3 Review Lectures: first-order recall drills on lectures flagged as review material.
+    // The "Cardio3-Review:" prefix routes them to Section VII and groups them under "Review Lectures".
+    { name: "Cardio3-Review: Pathology Review Handout - Neoplasia (PATH128)", data: window.Test_Review_PATH128 },
     { name: "Cardio-OMM: The Hospitalized Patient [Recall] (CV113)", data: window.Test_CV113_Recall },
     { name: "Cardio-OMM: The Hospitalized Patient [Boards] (CV113)", data: window.Test_CV113_Boards },
     { name: "Cardio-OMM: Pulmonary Disease Part 1 [Recall] (CV114)", data: window.Test_CV114_Recall },
