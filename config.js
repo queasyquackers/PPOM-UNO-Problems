@@ -655,6 +655,8 @@ const testsToLoad = [
     { name: "Cardio3-Review: Leukemias and Lymphomas Study Sheet (L154)", data: window.Test_Review_L154 },
     { name: "Cardio3-Review: Anticoagulants (L164)", data: window.Test_Review_L164 },
     { name: "Cardio3-Review: Fibrinolytics, Antiplatelets, and Antidotes (L165)", data: window.Test_Review_L165 },
+    // FOM Pathology Review Handout (Plummer, FOM lecture 128), Neoplasia section only (handout pages 5-9).
+    { name: "Cardio3-Review: Pathology Review Handout - Neoplasia (FOM128)", data: window.Test_Review_FOM128 },
 ];
 
 if (typeof window !== "undefined") {
