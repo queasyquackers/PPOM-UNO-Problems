@@ -52,7 +52,8 @@ document.addEventListener('DOMContentLoaded', () => {
             // group here under the same "Review Lectures" heading (unique per section because
             // the TOC groups are per-section).
             if (/^Cardio2-Review:/.test(test.name)) groupKey = "Review Lectures";
-            // CPR Block 3 review sets use the "Cardio3-Review:" prefix and group the same way.
+            // CPR Block 3 does the same with "Cardio3-Review:" (PPOM 1 neurovascular lectures,
+            // coagulation pharmacology, and the leukemia/lymphoma study sheet), routed to Section VII.
             if (/^Cardio3-Review:/.test(test.name)) groupKey = "Review Lectures";
             // A whole-block exam spans every week, so its "(CV58-112)" range would otherwise file
             // it under the first week. It gets its own group, which sorts after the last week.

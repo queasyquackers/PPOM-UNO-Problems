@@ -452,9 +452,9 @@ const PDF_MAPPING = {
     "PPOM33": "pdfs/Lecture # 33. L. Goldstein, Pharm.D. (PPT).pdf",
     "PPOM34": "pdfs/Lecture # 34. L. Goldstein, Pharm.D. (PPT).pdf",
     "PPOM39": "pdfs/Lecture # 39. L. Goldstein, Pharm.D. (PPT)-1.pdf",
-    // CPR Block 3 review lecture: Plummer's Pathology Review Handout (Lecture 128). The set covers
-    // only its Neoplasia section, pages 5-9 of the handout.
-    "PATH128": "pdfs/Lecture #128. M. Plummer, M.D. (Pathology Review Handout).pdf",
+    // CPR Block 3 review lecture: Plummer's FOM Pathology Review Handout (FOM lecture 128). FOM prefix
+    // because L128 is Palmer's PPOM lecture. The set covers only the Neoplasia section, pages 5-9.
+    "FOM128": "pdfs/Lecture #128. M. Plummer, M.D. (Pathology Review Handout).pdf",
     "CV61": "pdfs/Lecture # 61. D. Zhang, Ph.D. (PPT)-1.pdf",
     "CV65": "pdfs/Lecture # 65. M. Plummer, M.D. (PPT).pdf",
     "CV62": "pdfs/Lecture # 62. D. Zhang, Ph.D. (PPT)-1.pdf",
@@ -560,6 +560,7 @@ const PDF_MAPPING = {
     "CV152": "pdfs/Lecture #152. J. Holloway, Ph.D. (PPT).pdf",
     "CV145": "pdfs/Lecture # 145. J. Golbin, D.O. (PPT).pdf",
     "CV144": "pdfs/Lecture # 144. J. Golbin, D.O. (PPT).pdf",
+    "CV158": "pdfs/Lecture # 158. P. Ryo, D.O. (PPT)-2.pdf",
 };
 
 

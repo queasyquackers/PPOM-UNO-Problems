@@ -1,8 +1,8 @@
 // CPR Block 3 - Review Lecture: Pathology Review Handout, Neoplasia section (Lecture 128)
 // Faculty: Plummer
 // 20 first-order recall questions drawn only from the Neoplasia section (handout pages 5-9).
-// Slide links resolve through PDF_MAPPING["PATH128"].
-const Test_Review_PATH128 = [
+// Slide links resolve through PDF_MAPPING["FOM128"].
+const Test_Review_FOM128 = [
   {
     "id": 1,
     "category": "Nomenclature: Tumor Types",
@@ -31,8 +31,8 @@ const Test_Review_PATH128 = [
     ],
     "correctAnswerIndex": 1,
     "clinicalPearl": "Key takeaway: Keratinization, such as keratin pearls, marks squamous differentiation and points away from a pure adenocarcinoma.",
-    "lectureSource": "PATH128: Pathology Review Handout - Neoplasia",
-    "pdfLecture": "PATH128",
+    "lectureSource": "FOM128: Pathology Review Handout - Neoplasia",
+    "pdfLecture": "FOM128",
     "pdfPage": 5,
     "pdfQuote": "will produce keratin"
   },
@@ -64,8 +64,8 @@ const Test_Review_PATH128 = [
     ],
     "correctAnswerIndex": 3,
     "clinicalPearl": "Key takeaway: Lipoma is benign mesenchymal, adenoma benign epithelial, sarcoma malignant mesenchymal and carcinoma malignant epithelial.",
-    "lectureSource": "PATH128: Pathology Review Handout - Neoplasia",
-    "pdfLecture": "PATH128",
+    "lectureSource": "FOM128: Pathology Review Handout - Neoplasia",
+    "pdfLecture": "FOM128",
     "pdfPage": 5,
     "pdfQuote": "benign and mesenchymal"
   },
@@ -97,8 +97,8 @@ const Test_Review_PATH128 = [
     ],
     "correctAnswerIndex": 0,
     "clinicalPearl": "Key takeaway: Carcinomas are malignant epithelial tumors and sarcomas are malignant mesenchymal tumors, with different prognosis and treatment.",
-    "lectureSource": "PATH128: Pathology Review Handout - Neoplasia",
-    "pdfLecture": "PATH128",
+    "lectureSource": "FOM128: Pathology Review Handout - Neoplasia",
+    "pdfLecture": "FOM128",
     "pdfPage": 5,
     "pdfQuote": "a sarcoma is derived from mesenchymal tissue"
   },
@@ -130,8 +130,8 @@ const Test_Review_PATH128 = [
     ],
     "correctAnswerIndex": 2,
     "clinicalPearl": "Key takeaway: Metastasis is the definitive criterion for malignancy; every other feature is suggestive.",
-    "lectureSource": "PATH128: Pathology Review Handout - Neoplasia",
-    "pdfLecture": "PATH128",
+    "lectureSource": "FOM128: Pathology Review Handout - Neoplasia",
+    "pdfLecture": "FOM128",
     "pdfPage": 5,
     "pdfQuote": "THE ABILITY TO METASTASIZE"
   },
@@ -163,8 +163,8 @@ const Test_Review_PATH128 = [
     ],
     "correctAnswerIndex": 4,
     "clinicalPearl": "Key takeaway: Self-sufficient growth signaling comes from oncogene activation; insensitivity to inhibitory signals is a separate hallmark.",
-    "lectureSource": "PATH128: Pathology Review Handout - Neoplasia",
-    "pdfLecture": "PATH128",
+    "lectureSource": "FOM128: Pathology Review Handout - Neoplasia",
+    "pdfLecture": "FOM128",
     "pdfPage": 5,
     "pdfQuote": "usually because of oncogene activation"
   },
@@ -196,8 +196,8 @@ const Test_Review_PATH128 = [
     ],
     "correctAnswerIndex": 0,
     "clinicalPearl": "Key takeaway: Telomerase blocks telomere shortening, granting the limitless replicative potential that most somatic cells lack.",
-    "lectureSource": "PATH128: Pathology Review Handout - Neoplasia",
-    "pdfLecture": "PATH128",
+    "lectureSource": "FOM128: Pathology Review Handout - Neoplasia",
+    "pdfLecture": "FOM128",
     "pdfPage": 6,
     "pdfQuote": "limitless proliferative capacity"
   },
@@ -229,8 +229,8 @@ const Test_Review_PATH128 = [
     ],
     "correctAnswerIndex": 3,
     "clinicalPearl": "Key takeaway: Anaplasia means lack of differentiation, a malignant and high-grade word, unlike reversible metaplasia.",
-    "lectureSource": "PATH128: Pathology Review Handout - Neoplasia",
-    "pdfLecture": "PATH128",
+    "lectureSource": "FOM128: Pathology Review Handout - Neoplasia",
+    "pdfLecture": "FOM128",
     "pdfPage": 6,
     "pdfQuote": "lack of differentiation"
   },
@@ -262,8 +262,8 @@ const Test_Review_PATH128 = [
     ],
     "correctAnswerIndex": 1,
     "clinicalPearl": "Key takeaway: Dysplasia mimics neoplasia cytologically but does not invade or infiltrate.",
-    "lectureSource": "PATH128: Pathology Review Handout - Neoplasia",
-    "pdfLecture": "PATH128",
+    "lectureSource": "FOM128: Pathology Review Handout - Neoplasia",
+    "pdfLecture": "FOM128",
     "pdfPage": 6,
     "pdfQuote": "NOT associated with invasion/infiltration"
   },
@@ -295,8 +295,8 @@ const Test_Review_PATH128 = [
     ],
     "correctAnswerIndex": 4,
     "clinicalPearl": "Key takeaway: Grade is microscopic differentiation, low grade well differentiated and high grade poorly differentiated; stage is spread.",
-    "lectureSource": "PATH128: Pathology Review Handout - Neoplasia",
-    "pdfLecture": "PATH128",
+    "lectureSource": "FOM128: Pathology Review Handout - Neoplasia",
+    "pdfLecture": "FOM128",
     "pdfPage": 7,
     "pdfQuote": "Based on degree of differentiation"
   },
@@ -328,8 +328,8 @@ const Test_Review_PATH128 = [
     ],
     "correctAnswerIndex": 2,
     "clinicalPearl": "Key takeaway: Nodal spread raises stage, not grade; stage reflects size, nodes and metastases.",
-    "lectureSource": "PATH128: Pathology Review Handout - Neoplasia",
-    "pdfLecture": "PATH128",
+    "lectureSource": "FOM128: Pathology Review Handout - Neoplasia",
+    "pdfLecture": "FOM128",
     "pdfPage": 7,
     "pdfQuote": "will increase the stage of the cancer"
   },
@@ -361,8 +361,8 @@ const Test_Review_PATH128 = [
     ],
     "correctAnswerIndex": 3,
     "clinicalPearl": "Key takeaway: AFP pairs with hepatocellular carcinoma, PSA with prostate; serum markers help more with follow-up than detection.",
-    "lectureSource": "PATH128: Pathology Review Handout - Neoplasia",
-    "pdfLecture": "PATH128",
+    "lectureSource": "FOM128: Pathology Review Handout - Neoplasia",
+    "pdfLecture": "FOM128",
     "pdfPage": 7,
     "pdfQuote": "be familiar with alpha-fetoprotein"
   },
@@ -394,8 +394,8 @@ const Test_Review_PATH128 = [
     ],
     "correctAnswerIndex": 0,
     "clinicalPearl": "Key takeaway: Chronic gastric Helicobacter pylori can induce low-grade lymphoma; HPV causes cervical squamous cell carcinoma.",
-    "lectureSource": "PATH128: Pathology Review Handout - Neoplasia",
-    "pdfLecture": "PATH128",
+    "lectureSource": "FOM128: Pathology Review Handout - Neoplasia",
+    "pdfLecture": "FOM128",
     "pdfPage": 7,
     "pdfQuote": "may induce a low grade"
   },
@@ -427,8 +427,8 @@ const Test_Review_PATH128 = [
     ],
     "correctAnswerIndex": 4,
     "clinicalPearl": "Key takeaway: Proto-oncogenes such as RAS promote growth, tumor suppressors such as APC inhibit it, and Bcl-2 blocks apoptosis.",
-    "lectureSource": "PATH128: Pathology Review Handout - Neoplasia",
-    "pdfLecture": "PATH128",
+    "lectureSource": "FOM128: Pathology Review Handout - Neoplasia",
+    "pdfLecture": "FOM128",
     "pdfPage": 7,
     "pdfQuote": "Tumor suppressor genes"
   },
@@ -460,8 +460,8 @@ const Test_Review_PATH128 = [
     ],
     "correctAnswerIndex": 1,
     "clinicalPearl": "Key takeaway: RAS point mutations, the most common proto-oncogene abnormality, block GTP hydrolysis and lock RAS on.",
-    "lectureSource": "PATH128: Pathology Review Handout - Neoplasia",
-    "pdfLecture": "PATH128",
+    "lectureSource": "FOM128: Pathology Review Handout - Neoplasia",
+    "pdfLecture": "FOM128",
     "pdfPage": 8,
     "pdfQuote": "inability to hydrolyze GTP"
   },
@@ -493,8 +493,8 @@ const Test_Review_PATH128 = [
     ],
     "correctAnswerIndex": 2,
     "clinicalPearl": "Key takeaway: MYC translocation drives Burkitt lymphoma; N-Myc amplifies in neuroblastoma and L-Myc in small cell lung cancer.",
-    "lectureSource": "PATH128: Pathology Review Handout - Neoplasia",
-    "pdfLecture": "PATH128",
+    "lectureSource": "FOM128: Pathology Review Handout - Neoplasia",
+    "pdfLecture": "FOM128",
     "pdfPage": 8,
     "pdfQuote": "dysregulation of Myc expression in Burkitt lymphoma"
   },
@@ -526,8 +526,8 @@ const Test_Review_PATH128 = [
     ],
     "correctAnswerIndex": 4,
     "clinicalPearl": "Key takeaway: p53, the molecular policeman, arrests damaged cells through p21 and kills them through BAX.",
-    "lectureSource": "PATH128: Pathology Review Handout - Neoplasia",
-    "pdfLecture": "PATH128",
+    "lectureSource": "FOM128: Pathology Review Handout - Neoplasia",
+    "pdfLecture": "FOM128",
     "pdfPage": 8,
     "pdfQuote": "Acts mainly via cell cycle inhibitor p21"
   },
@@ -559,8 +559,8 @@ const Test_Review_PATH128 = [
     ],
     "correctAnswerIndex": 0,
     "clinicalPearl": "Key takeaway: Li-Fraumeni patients need one hit, not two, to lose p53, causing sarcomas, breast cancer, leukemia and brain tumors.",
-    "lectureSource": "PATH128: Pathology Review Handout - Neoplasia",
-    "pdfLecture": "PATH128",
+    "lectureSource": "FOM128: Pathology Review Handout - Neoplasia",
+    "pdfLecture": "FOM128",
     "pdfPage": 8,
     "pdfQuote": "patients inherit one mutant p53 allele"
   },
@@ -592,8 +592,8 @@ const Test_Review_PATH128 = [
     ],
     "correctAnswerIndex": 2,
     "clinicalPearl": "Key takeaway: A paraneoplastic syndrome can be the first clue to a hidden tumor; myasthenia gravis points to thymoma.",
-    "lectureSource": "PATH128: Pathology Review Handout - Neoplasia",
-    "pdfLecture": "PATH128",
+    "lectureSource": "FOM128: Pathology Review Handout - Neoplasia",
+    "pdfLecture": "FOM128",
     "pdfPage": 8,
     "pdfQuote": "myasthenia gravis (thymoma)"
   },
@@ -625,8 +625,8 @@ const Test_Review_PATH128 = [
     ],
     "correctAnswerIndex": 3,
     "clinicalPearl": "Key takeaway: The Warburg effect trades ATP efficiency for carbon building blocks, and is shared by embryonic tissue.",
-    "lectureSource": "PATH128: Pathology Review Handout - Neoplasia",
-    "pdfLecture": "PATH128",
+    "lectureSource": "FOM128: Pathology Review Handout - Neoplasia",
+    "pdfLecture": "FOM128",
     "pdfPage": 9,
     "pdfQuote": "aerobic glycolysis provides rapidly dividing tumor cells"
   },
@@ -658,11 +658,11 @@ const Test_Review_PATH128 = [
     ],
     "correctAnswerIndex": 1,
     "clinicalPearl": "Key takeaway: FDG PET exploits tumor glucose hunger, and rapidly growing tumors are markedly PET-positive.",
-    "lectureSource": "PATH128: Pathology Review Handout - Neoplasia",
-    "pdfLecture": "PATH128",
+    "lectureSource": "FOM128: Pathology Review Handout - Neoplasia",
+    "pdfLecture": "FOM128",
     "pdfPage": 9,
     "pdfQuote": "tumors are PET-positive"
   }
 ];
 
-window.Test_Review_PATH128 = Test_Review_PATH128;
+window.Test_Review_FOM128 = Test_Review_FOM128;
