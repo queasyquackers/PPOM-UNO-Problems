@@ -39,6 +39,13 @@ document.addEventListener('DOMContentLoaded', () => {
                 if (wk) groupKey = `Week ${wk}`;
             }
 
+            // GI (PPOM III) works the same way from "(GIn)".
+            const giMatch = test.name.match(/\(GI(\d+)(?:[-–]\d+)?\)/);
+            if (giMatch && window.giWeek) {
+                const wk = window.giWeek(parseInt(giMatch[1], 10));
+                if (wk) groupKey = `Week ${wk}`;
+            }
+
             // CPR Block 1 also carries first-order review sets drawn from FOM and PPOM 1.
             // They use the same "Cardio-" routing prefix so getTestSection files them under
             // Section V, but they belong to no curriculum week, so they get their own group.
@@ -812,7 +819,7 @@ document.addEventListener('DOMContentLoaded', () => {
         const list = getEl('summary-by-lecture');
         if (!section || !list) return;
 
-        const WEEKLY_EXAM = /^Cardio-(WEEK|BLOCK) \d+ CUMULATIVE EXAM\b/;
+        const WEEKLY_EXAM = /^(?:Cardio|GI)-(WEEK|BLOCK) \d+ CUMULATIVE EXAM\b/;
         if (!WEEKLY_EXAM.test(testName)) {
             section.style.display = 'none';
             list.innerHTML = '';
@@ -821,7 +828,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
         const WEAK_BELOW_PCT = 70;
         // "CV7: ..." -> CV7   "Lecture 50: ..." -> L50   "Lecture 52/53: ..." -> L52/53
-        const SOURCE_RE = /^\s*(?:((?:CV|FOM|L)\d+[a-z]?)|[Ll]ectures?\s+(\d+[a-z]?(?:\s*[\/&]\s*\d+[a-z]?)*))\s*:\s*(.*)$/;
+        const SOURCE_RE = /^\s*(?:((?:CV|GI|FOM|L)\d+[a-z]?)|[Ll]ectures?\s+(\d+[a-z]?(?:\s*[\/&]\s*\d+[a-z]?)*))\s*:\s*(.*)$/;
         const esc = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
 
         const lectures = new Map();
@@ -1433,9 +1440,9 @@ document.addEventListener('DOMContentLoaded', () => {
                 // mix lectures (cumulative exams) and for ids the test-name pattern cannot carry
                 // (e.g. FOM60, where the bare number 60 belongs to a different course's lecture).
                 // Fall back to the id embedded in the test name for ordinary per-lecture tests.
-                const lectureIdMatch = currentTestName.match(/\(((?:L|CV|FOM)\d+[a-z]?)\)/);
+                const lectureIdMatch = currentTestName.match(/\(((?:L|CV|GI|FOM)\d+[a-z]?)\)/);
                 lectureId = question.pdfLecture
-                    || (question.lectureSource || '').match(/^((?:L|CV|FOM)\d+[a-z]?)/)?.[1]
+                    || (question.lectureSource || '').match(/^((?:L|CV|GI|FOM)\d+[a-z]?)/)?.[1]
                     || (lectureIdMatch ? lectureIdMatch[1] : currentTestName.replace(/^(\d+-)/, '').trim());
                 pageNum = question.pdfPage;
                 console.log("Direct PDF reference - Lecture:", lectureId, "Page:", pageNum);
@@ -1912,9 +1919,9 @@ document.addEventListener('DOMContentLoaded', () => {
                 // mix lectures (cumulative exams) and for ids the test-name pattern cannot carry
                 // (e.g. FOM60, where the bare number 60 belongs to a different course's lecture).
                 // Fall back to the id embedded in the test name for ordinary per-lecture tests.
-                const lectureIdMatch = currentTestName.match(/\(((?:L|CV|FOM)\d+[a-z]?)\)/);
+                const lectureIdMatch = currentTestName.match(/\(((?:L|CV|GI|FOM)\d+[a-z]?)\)/);
                 lectureId = q.pdfLecture
-                    || (q.lectureSource || '').match(/^((?:L|CV|FOM)\d+[a-z]?)/)?.[1]
+                    || (q.lectureSource || '').match(/^((?:L|CV|GI|FOM)\d+[a-z]?)/)?.[1]
                     || (lectureIdMatch ? lectureIdMatch[1] : currentTestName.replace(/^(\d+-)/, '').trim());
                 pageNum = q.pdfPage;
             }
