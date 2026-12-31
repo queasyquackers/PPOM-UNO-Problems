@@ -29,6 +29,10 @@ const SECTIONS = [
     { id: "cpr2",   romanNumeral: "VI",  name: "CPR Block 2",                     dek: "Ischemia, rhythm, valves, lung.", weeks: [7, 8, 9, 10, 11] },
     // CPR Block 3 (semester 2, weeks 13-17): lectures 113 and up, routed the same way.
     { id: "cpr3",   romanNumeral: "VII", name: "CPR Block 3",                     dek: "Lung disease, infection, kidney.", weeks: [13, 14, 15, 16, 17] },
+    // GI (semester 3, PPOM III weeks 1-4). Lecture numbers restart at 1, so tests carry a
+    // "GI-" name prefix and a "(GIn)" id; weeks 1-4 repeat Neurology's, which is safe because
+    // getTestSection matches the prefix before it consults weeks.
+    { id: "gi",     romanNumeral: "VIII", name: "Gastrointestinal",               dek: "Gut, liver, pancreas, metabolism.", weeks: [1, 2, 3, 4] },
 ];
 
 // First lecture number of CPR Block 2. CV numbers at or above it route to Section VI.
@@ -43,7 +47,11 @@ const CPR3_FIRST_LECTURE = 113;
 // or Section VII (CPR Block 3) when it is CPR3_FIRST_LECTURE or higher.
 // Cardio2-Review-prefixed tests always route to Section VI (CPR Block 2), regardless of lecture id.
 // Cardio3-Review-prefixed tests always route to Section VII (CPR Block 3), regardless of lecture id.
+// GI-prefixed tests (e.g. "GI-Physiology: Stomach [Recall] (GI7)") live under Section VIII.
 function getTestSection(testName) {
+    if (/^GI-/.test(testName)) {
+        return SECTIONS.find(s => s.id === "gi") || null;
+    }
     if (/^Cardio2-Review:/.test(testName)) {
         return SECTIONS.find(s => s.id === "cpr2") || null;
     }
@@ -79,7 +87,15 @@ function cprWeek(n) {
     return row ? row[2] : null;
 }
 
+// GI block (PPOM III) curriculum weeks, by lecture number.
+const GI_WEEKS = [[1, 16, 1], [17, 25, 2], [26, 42, 3], [43, 53, 4]];
+function giWeek(n) {
+    const row = GI_WEEKS.find(([lo, hi]) => n >= lo && n <= hi);
+    return row ? row[2] : null;
+}
+
 if (typeof window !== "undefined") {
+    window.giWeek = giWeek;
     window.BLOCK_INFO = BLOCK_INFO;
     window.SECTIONS = SECTIONS;
     window.getTestSection = getTestSection;
@@ -657,6 +673,36 @@ const testsToLoad = [
     { name: "Cardio3-Review: Fibrinolytics, Antiplatelets, and Antidotes (L165)", data: window.Test_Review_L165 },
     // FOM Pathology Review Handout (Plummer, FOM lecture 128), Neoplasia section only (handout pages 5-9).
     { name: "Cardio3-Review: Pathology Review Handout - Neoplasia (FOM128)", data: window.Test_Review_FOM128 },
+    { name: "GI-OMM: Cranial Nerve Entrapment [Recall] (GI1)", data: window.Test_GI1_Recall },
+    { name: "GI-OMM: Cranial Nerve Entrapment [Boards] (GI1)", data: window.Test_GI1_Boards },
+    { name: "GI-OMM: Osteopathic Considerations of Dizziness [Recall] (GI2)", data: window.Test_GI2_Recall },
+    { name: "GI-OMM: Osteopathic Considerations of Dizziness [Boards] (GI2)", data: window.Test_GI2_Boards },
+    { name: "GI-DPR: GI Clinical Decision Making [Recall] (GI4)", data: window.Test_GI4_Recall },
+    { name: "GI-DPR: GI Clinical Decision Making [Boards] (GI4)", data: window.Test_GI4_Boards },
+    { name: "GI-Histology: Upper GI System [Recall] (GI5)", data: window.Test_GI5_Recall },
+    { name: "GI-Histology: Upper GI System [Boards] (GI5)", data: window.Test_GI5_Boards },
+    { name: "GI-Physiology: Oropharynx and Esophagus [Recall] (GI6)", data: window.Test_GI6_Recall },
+    { name: "GI-Physiology: Oropharynx and Esophagus [Boards] (GI6)", data: window.Test_GI6_Boards },
+    { name: "GI-Physiology: Stomach [Recall] (GI7)", data: window.Test_GI7_Recall },
+    { name: "GI-Physiology: Stomach [Boards] (GI7)", data: window.Test_GI7_Boards },
+    { name: "GI-Pathology: Oropharynx [Recall] (GI8)", data: window.Test_GI8_Recall },
+    { name: "GI-Pathology: Oropharynx [Boards] (GI8)", data: window.Test_GI8_Boards },
+    { name: "GI-Pathology: Esophageal and Gastric Neoplasms [Recall] (GI9)", data: window.Test_GI9_Recall },
+    { name: "GI-Pathology: Esophageal and Gastric Neoplasms [Boards] (GI9)", data: window.Test_GI9_Boards },
+    { name: "GI-Clinical: Disorders of Esophageal Function [Recall] (GI10)", data: window.Test_GI10_Recall },
+    { name: "GI-Clinical: Disorders of Esophageal Function [Boards] (GI10)", data: window.Test_GI10_Boards },
+    { name: "GI-Clinical: Peptic Ulcer and Gastritis [Recall] (GI11)", data: window.Test_GI11_Recall },
+    { name: "GI-Clinical: Peptic Ulcer and Gastritis [Boards] (GI11)", data: window.Test_GI11_Boards },
+    { name: "GI-Pharmacology: Gastric Acidity, PUD and GERD Drugs [Recall] (GI12)", data: window.Test_GI12_Recall },
+    { name: "GI-Pharmacology: Gastric Acidity, PUD and GERD Drugs [Boards] (GI12)", data: window.Test_GI12_Boards },
+    { name: "GI-Histology: Liver, Gallbladder and Pancreas [Recall] (GI13)", data: window.Test_GI13_Recall },
+    { name: "GI-Histology: Liver, Gallbladder and Pancreas [Boards] (GI13)", data: window.Test_GI13_Boards },
+    { name: "GI-Physiology: Liver [Recall] (GI14)", data: window.Test_GI14_Recall },
+    { name: "GI-Physiology: Liver [Boards] (GI14)", data: window.Test_GI14_Boards },
+    { name: "GI-Biochemistry: Heme Metabolism and Jaundice [Recall] (GI15)", data: window.Test_GI15_Recall },
+    { name: "GI-Biochemistry: Heme Metabolism and Jaundice [Boards] (GI15)", data: window.Test_GI15_Boards },
+    { name: "GI-Physiology: Exocrine Pancreas [Recall] (GI16)", data: window.Test_GI16_Recall },
+    { name: "GI-Physiology: Exocrine Pancreas [Boards] (GI16)", data: window.Test_GI16_Boards },
 ];
 
 if (typeof window !== "undefined") {
