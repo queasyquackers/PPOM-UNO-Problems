@@ -576,6 +576,15 @@ const PDF_MAPPING = {
     "GI16": "pdfs/Lecture #16_PPT-pdf_V. Grubisic, M.D. Ph.D..pdf",
     "GI1": "pdfs/Lecture # 1. H. Ettlinger, D.O (PPT)-2.pdf",
     "GI2": "pdfs/Lecture # 2. T. Flaum, D.O. (PPT).pdf",
+    "GI17": "pdfs/Lecture #17. S. Yao (PPT-pdf).pdf",
+    "GI18": "pdfs/Lecture #18_PPT-pdf_M. Ventimiglia, D.O..pdf",
+    "GI19": "pdfs/Lecture #19_PPT-pdf_R. Abu-Sbaih, D.O..pdf",
+    "GI20": "pdfs/Lecture #20_PPT-pdf_PancreasPathology (1)_Maria Plummer.pdf",
+    "GI21": "pdfs/Lecture #21. W. Zaloga, D.O. (PPT-pdf) (Parts 1-2).pdf",
+    "GI22": "pdfs/Lecture # 22_PPT-pdf_G Saggio, D.O..pdf",
+    "GI23": "pdfs/Lecture # 23_PPT-pdf_W. Palmer, M.D..pdf",
+    "GI24": "pdfs/Lecture #24_PPT-pdf_Clinical Pancreatitis Abraham PPO_Carl Abraham.pdf",
+    "GI25": "pdfs/Lecture #25_PPT-pdf_Radiology Medical Imaging of the GI Tract_Rahman.pdf",
 };
 
 
