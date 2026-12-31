@@ -673,6 +673,18 @@ const testsToLoad = [
     { name: "Cardio3-Review: Fibrinolytics, Antiplatelets, and Antidotes (L165)", data: window.Test_Review_L165 },
     // FOM Pathology Review Handout (Plummer, FOM lecture 128), Neoplasia section only (handout pages 5-9).
     { name: "Cardio3-Review: Pathology Review Handout - Neoplasia (FOM128)", data: window.Test_Review_FOM128 },
+    { name: "GI-DPR: GI Clinical Decision Making [Recall] (GI4)", data: window.Test_GI4_Recall },
+    { name: "GI-DPR: GI Clinical Decision Making [Boards] (GI4)", data: window.Test_GI4_Boards },
+    { name: "GI-Histology: Upper GI System [Recall] (GI5)", data: window.Test_GI5_Recall },
+    { name: "GI-Histology: Upper GI System [Boards] (GI5)", data: window.Test_GI5_Boards },
+    { name: "GI-Physiology: Oropharynx and Esophagus [Recall] (GI6)", data: window.Test_GI6_Recall },
+    { name: "GI-Physiology: Oropharynx and Esophagus [Boards] (GI6)", data: window.Test_GI6_Boards },
+    { name: "GI-Physiology: Stomach [Recall] (GI7)", data: window.Test_GI7_Recall },
+    { name: "GI-Physiology: Stomach [Boards] (GI7)", data: window.Test_GI7_Boards },
+    { name: "GI-Pathology: Oropharynx [Recall] (GI8)", data: window.Test_GI8_Recall },
+    { name: "GI-Pathology: Oropharynx [Boards] (GI8)", data: window.Test_GI8_Boards },
+    { name: "GI-Pathology: Esophageal and Gastric Neoplasms [Recall] (GI9)", data: window.Test_GI9_Recall },
+    { name: "GI-Pathology: Esophageal and Gastric Neoplasms [Boards] (GI9)", data: window.Test_GI9_Boards },
 ];
 
 if (typeof window !== "undefined") {

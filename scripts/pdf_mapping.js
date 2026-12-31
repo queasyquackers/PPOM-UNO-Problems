@@ -561,6 +561,12 @@ const PDF_MAPPING = {
     "CV145": "pdfs/Lecture # 145. J. Golbin, D.O. (PPT).pdf",
     "CV144": "pdfs/Lecture # 144. J. Golbin, D.O. (PPT).pdf",
     "CV158": "pdfs/Lecture # 158. P. Ryo, D.O. (PPT)-2.pdf",
+    "GI4": "pdfs/Lecture #4_PPT-pdf_S. Rivera-Martinez, D.O..pdf",
+    "GI5": "pdfs/Lecture #5_PPT-pdf_ B. Beatty, Ph.D..pdf",
+    "GI6": "pdfs/Lecture #6_PPT-pdf_V. Grubisic, M.D. Ph.D..pdf",
+    "GI7": "pdfs/Lecture #7_PPT-pdf_V. Grubisic, M.D. Ph.D.-1.pdf",
+    "GI8": "pdfs/Lecture #8_PPT-pdf_E. Petcu D.O..pdf",
+    "GI9": "pdfs/Lecture # 9. M. Plummer, M.D. (PPT).pdf",
 };
 
 
