@@ -567,6 +567,15 @@ const PDF_MAPPING = {
     "GI7": "pdfs/Lecture #7_PPT-pdf_V. Grubisic, M.D. Ph.D.-1.pdf",
     "GI8": "pdfs/Lecture #8_PPT-pdf_E. Petcu D.O..pdf",
     "GI9": "pdfs/Lecture # 9. M. Plummer, M.D. (PPT).pdf",
+    "GI10": "pdfs/Lecture #10. H. Pasternak, D.O. (PPT)-1.pdf",
+    "GI11": "pdfs/Lecture #11_PPT-pdf_C. Abraham, M.D..pdf",
+    "GI12": "pdfs/Lecture # 12. M. Pino, Ph.D. (PPT).pdf",
+    "GI13": "pdfs/Lecture #13_PPT-pdf_ B. Beatty, Ph.D..pdf",
+    "GI14": "pdfs/Lecture #14_PPT-pdf_V. Grubisic, M.D. Ph.D..pdf",
+    "GI15": "pdfs/Lecture #15_PPT-pdf_D. Zhang, Ph.D..pdf",
+    "GI16": "pdfs/Lecture #16_PPT-pdf_V. Grubisic, M.D. Ph.D..pdf",
+    "GI1": "pdfs/Lecture # 1. H. Ettlinger, D.O (PPT)-2.pdf",
+    "GI2": "pdfs/Lecture # 2. T. Flaum, D.O. (PPT).pdf",
 };
 
 
