@@ -673,6 +673,17 @@ const testsToLoad = [
     { name: "Cardio3-Review: Fibrinolytics, Antiplatelets, and Antidotes (L165)", data: window.Test_Review_L165 },
     // FOM Pathology Review Handout (Plummer, FOM lecture 128), Neoplasia section only (handout pages 5-9).
     { name: "Cardio3-Review: Pathology Review Handout - Neoplasia (FOM128)", data: window.Test_Review_FOM128 },
+
+    // GI Block Review Lectures: 20-item first-order recall drills on earlier lectures revisited for
+    // PPOM III. The "GI-Review:" prefix routes them to Section VIII and groups them under "Review
+    // Lectures". L54 is the same deck (and the same set) as in the CPR Block 3 review group, listed
+    // here too because it is assigned for both blocks. L123 is one deck covering lectures 123 and 124.
+    { name: "GI-Review: Fibrous Proteins - Collagen and Elastin (FOM18)", data: window.Test_Review_FOM18 },
+    { name: "GI-Review: Metabolism Pathways (FOM22)", data: window.Test_Review_FOM22 },
+    { name: "GI-Review: Aphasias and Common Stroke Syndromes (L54)", data: window.Test_Review_L54 },
+    { name: "GI-Review: Pelvis and Perineum I (FOM68)", data: window.Test_Review_FOM68 },
+    { name: "GI-Review: Pelvis and Perineum II (FOM69)", data: window.Test_Review_FOM69 },
+    { name: "GI-Review: Adaptive Immunity I and II (L123)", data: window.Test_Review_L123 },
     { name: "GI-OMM: Cranial Nerve Entrapment [Recall] (GI1)", data: window.Test_GI1_Recall },
     { name: "GI-OMM: Cranial Nerve Entrapment [Boards] (GI1)", data: window.Test_GI1_Boards },
     { name: "GI-OMM: Osteopathic Considerations of Dizziness [Recall] (GI2)", data: window.Test_GI2_Recall },

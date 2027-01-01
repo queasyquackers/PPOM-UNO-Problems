@@ -62,6 +62,8 @@ document.addEventListener('DOMContentLoaded', () => {
             // CPR Block 3 does the same with "Cardio3-Review:" (PPOM 1 neurovascular lectures,
             // coagulation pharmacology, and the leukemia/lymphoma study sheet), routed to Section VII.
             if (/^Cardio3-Review:/.test(test.name)) groupKey = "Review Lectures";
+            // GI (PPOM III) does the same with "GI-Review:", routed to Section VIII.
+            if (/^GI-Review:/.test(test.name)) groupKey = "Review Lectures";
             // A whole-block exam spans every week, so its "(CV58-112)" range would otherwise file
             // it under the first week. It gets its own group, which sorts after the last week.
             if (/^Cardio-BLOCK \d+ CUMULATIVE EXAM\b/.test(test.name)) groupKey = "Block Exam";
