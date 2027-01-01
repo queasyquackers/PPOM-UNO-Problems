@@ -604,6 +604,17 @@ const PDF_MAPPING = {
     "GI40": "pdfs/Lecture #40_PPT-pdf_E. Yusupov, D.O..pdf",
     "GI41": "pdfs/Lecture #41_PPT-pdf_D. Zhang, Ph.D..pdf",
     "GI42": "pdfs/Lecture #42_PPT-pdf_ I. Storch, D.O..pdf",
+    "GI43": "pdfs/Lecture # 43. M.Ventimigila D.O. (PPT-pdf).pdf",
+    "GI44": "pdfs/Lecture # 44 H. Ettlinger, D.O (PPT-pdf).pdf",
+    "GI45": "pdfs/Lecture #45_PPT-pdf_OMM Lab #47_T. Flaum, D.O..pdf",
+    "GI46": "pdfs/Lecture #46_PPT-pdf_L. Goldstein, Pharm. D..pdf",
+    "GI47": "pdfs/Lecture #47_PPT-pdf_G. Saggio, D.O..pdf",
+    "GI48": "pdfs/Lecture #48_PPT-pdf_G. Saggio, D.O..pdf",
+    "GI49": "pdfs/Lecture #49_PPT-pdf_D. Zhang, Ph.D..pdf",
+    "GI50": "pdfs/Lecture # 50. H. Pasternak, D.O. (PPT-pdf).pdf",
+    "GI51": "pdfs/Lecture #51_PPT-pdf_M. Gindi, M.D..pdf",
+    "GI52": "pdfs/Lecture #52_PPT-pdf_M. Gindi, M.D..pdf",
+    "GI53": "pdfs/Lecture #53_PPT-pdf_D. Zhang, Ph.D..pdf",
 };
 
 
