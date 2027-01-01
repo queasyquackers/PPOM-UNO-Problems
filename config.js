@@ -673,6 +673,17 @@ const testsToLoad = [
     { name: "Cardio3-Review: Fibrinolytics, Antiplatelets, and Antidotes (L165)", data: window.Test_Review_L165 },
     // FOM Pathology Review Handout (Plummer, FOM lecture 128), Neoplasia section only (handout pages 5-9).
     { name: "Cardio3-Review: Pathology Review Handout - Neoplasia (FOM128)", data: window.Test_Review_FOM128 },
+
+    // GI Block Review Lectures: 20-item first-order recall drills on earlier lectures revisited for
+    // PPOM III. The "GI-Review:" prefix routes them to Section VIII and groups them under "Review
+    // Lectures". L54 is the same deck (and the same set) as in the CPR Block 3 review group, listed
+    // here too because it is assigned for both blocks. L123 is one deck covering lectures 123 and 124.
+    { name: "GI-Review: Fibrous Proteins - Collagen and Elastin (FOM18)", data: window.Test_Review_FOM18 },
+    { name: "GI-Review: Metabolism Pathways (FOM22)", data: window.Test_Review_FOM22 },
+    { name: "GI-Review: Aphasias and Common Stroke Syndromes (L54)", data: window.Test_Review_L54 },
+    { name: "GI-Review: Pelvis and Perineum I (FOM68)", data: window.Test_Review_FOM68 },
+    { name: "GI-Review: Pelvis and Perineum II (FOM69)", data: window.Test_Review_FOM69 },
+    { name: "GI-Review: Adaptive Immunity I and II (L123)", data: window.Test_Review_L123 },
     { name: "GI-OMM: Cranial Nerve Entrapment [Recall] (GI1)", data: window.Test_GI1_Recall },
     { name: "GI-OMM: Cranial Nerve Entrapment [Boards] (GI1)", data: window.Test_GI1_Boards },
     { name: "GI-OMM: Osteopathic Considerations of Dizziness [Recall] (GI2)", data: window.Test_GI2_Recall },
@@ -751,6 +762,28 @@ const testsToLoad = [
     { name: "GI-Biochemistry: Complex Lipids [Boards] (GI41)", data: window.Test_GI41_Boards },
     { name: "GI-Clinical: Colonic Neoplasias [Recall] (GI42)", data: window.Test_GI42_Recall },
     { name: "GI-Clinical: Colonic Neoplasias [Boards] (GI42)", data: window.Test_GI42_Boards },
+    { name: "GI-OMM: OMM and Early Childhood [Recall] (GI43)", data: window.Test_GI43_Recall },
+    { name: "GI-OMM: OMM and Early Childhood [Boards] (GI43)", data: window.Test_GI43_Boards },
+    { name: "GI-OMM: Osteopathic Considerations of GI Issues [Recall] (GI44)", data: window.Test_GI44_Recall },
+    { name: "GI-OMM: Osteopathic Considerations of GI Issues [Boards] (GI44)", data: window.Test_GI44_Boards },
+    { name: "GI-OMM: Pelvic and Sacral Techniques [Recall] (GI45)", data: window.Test_GI45_Recall },
+    { name: "GI-OMM: Pelvic and Sacral Techniques [Boards] (GI45)", data: window.Test_GI45_Boards },
+    { name: "GI-Pharmacology: Disorders of Bowel Motility and Water Flux [Recall] (GI46)", data: window.Test_GI46_Recall },
+    { name: "GI-Pharmacology: Disorders of Bowel Motility and Water Flux [Boards] (GI46)", data: window.Test_GI46_Boards },
+    { name: "GI-Surgery: Acute Abdomen [Recall] (GI47)", data: window.Test_GI47_Recall },
+    { name: "GI-Surgery: Acute Abdomen [Boards] (GI47)", data: window.Test_GI47_Boards },
+    { name: "GI-Surgery: Hernias [Recall] (GI48)", data: window.Test_GI48_Recall },
+    { name: "GI-Surgery: Hernias [Boards] (GI48)", data: window.Test_GI48_Boards },
+    { name: "GI-Biochemistry: Amino Acid Metabolism I [Recall] (GI49)", data: window.Test_GI49_Recall },
+    { name: "GI-Biochemistry: Amino Acid Metabolism I [Boards] (GI49)", data: window.Test_GI49_Boards },
+    { name: "GI-Clinical: Vascular Diseases of the GI Tract [Recall] (GI50)", data: window.Test_GI50_Recall },
+    { name: "GI-Clinical: Vascular Diseases of the GI Tract [Boards] (GI50)", data: window.Test_GI50_Boards },
+    { name: "GI-Toxicology: Poisoned Patient and Gastric Decontamination [Recall] (GI51)", data: window.Test_GI51_Recall },
+    { name: "GI-Toxicology: Poisoned Patient and Gastric Decontamination [Boards] (GI51)", data: window.Test_GI51_Boards },
+    { name: "GI-Toxicology: Caustic and Foreign Body Ingestions [Recall] (GI52)", data: window.Test_GI52_Recall },
+    { name: "GI-Toxicology: Caustic and Foreign Body Ingestions [Boards] (GI52)", data: window.Test_GI52_Boards },
+    { name: "GI-Biochemistry: Urea Cycle [Recall] (GI53)", data: window.Test_GI53_Recall },
+    { name: "GI-Biochemistry: Urea Cycle [Boards] (GI53)", data: window.Test_GI53_Boards },
 ];
 
 if (typeof window !== "undefined") {
