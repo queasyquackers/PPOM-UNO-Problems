@@ -585,6 +585,21 @@ const PDF_MAPPING = {
     "GI23": "pdfs/Lecture # 23_PPT-pdf_W. Palmer, M.D..pdf",
     "GI24": "pdfs/Lecture #24_PPT-pdf_Clinical Pancreatitis Abraham PPO_Carl Abraham.pdf",
     "GI25": "pdfs/Lecture #25_PPT-pdf_Radiology Medical Imaging of the GI Tract_Rahman.pdf",
+    "GI26": "pdfs/Lecture #26_PPT-pdf_M. Terzella, D.O..pdf",
+    "GI27": "pdfs/Lecture #27_PPT-pdf_Osteopathic Consideration_To Shan Li.pdf",
+    "GI29": "pdfs/Lecture #29_PPT-pdf_M. Pino, Ph.D..pdf",
+    "GI30": "pdfs/Lecture #30_PPT-pdf_D. Zhang, Ph.D..pdf",
+    "GI31": "pdfs/Lecture #31_PPT-pdf_D. Zhang, Ph.D..pdf",
+    "GI32": "pdfs/Lecture #32_PPT-pdf_ B. Beatty, Ph.D..pdf",
+    "GI33": "pdfs/Lecture #33_PPT-pdf_V. Grubisic, M.D. Ph.D..pdf",
+    "GI34": "pdfs/Lecture #34_PPT-pdf_V. Grubisic, M.D. Ph.D..pdf",
+    "GI35": "pdfs/Lecture #35_PPT-pdf_M. Haar, Ph.D..pdf",
+    "GI36": "pdfs/Lecture #36_PPT-pdf_M. Plummer, M.D..pdf",
+    "GI38": "pdfs/Lecture #38_PPT-pdf_C. Abraham, M.D..pdf",
+    "GI39": "pdfs/Lecture #39_PPT-pdf_L. Goldstein, Pharm. D..pdf",
+    "GI40": "pdfs/Lecture #40_PPT-pdf_E. Yusupov, D.O..pdf",
+    "GI41": "pdfs/Lecture #41_PPT-pdf_D. Zhang, Ph.D..pdf",
+    "GI42": "pdfs/Lecture #42_PPT-pdf_ I. Storch, D.O..pdf",
 };
 
 
